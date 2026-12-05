@@ -4,7 +4,7 @@ using GameLogic;
 using Player;
 using UnityEngine;
 
-namespace Foxberry
+namespace Controller
 {
     public sealed class HealthPickup : MonoBehaviour
     {
@@ -117,11 +117,7 @@ namespace Foxberry
 
         private void OnDrawGizmos()
         {
-            Gizmos.color = _isCollected
-                ? Color.red
-                : _canPickup
-                ? Color.green
-                : Color.yellow;
+            Gizmos.color = _isCollected ? Color.red : _canPickup ? Color.green : Color.yellow;
             Gizmos.DrawWireSphere(transform.position, GizmoRadius);
         }
 

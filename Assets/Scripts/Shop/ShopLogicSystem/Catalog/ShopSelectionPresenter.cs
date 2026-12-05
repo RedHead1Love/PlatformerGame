@@ -1,7 +1,7 @@
 using GameLogic;
 using UnityEngine;
 
-namespace Foxberry.Shop
+namespace Controller.Shop
 {
     public sealed class ShopSelectionPresenter
     {
@@ -54,9 +54,9 @@ namespace Foxberry.Shop
             else
             {
                 _uiManager.UpdateRightPanel(null,
-                     null,
-                     null,
-                     GetCurrencyDescription(_navigationController.CurrentCurrency));
+                null,
+                null,
+                GetCurrencyDescription(_navigationController.CurrentCurrency));
             }
         }
 

@@ -3,7 +3,7 @@ using Player;
 using Player.Abilities;
 using UnityEngine;
 
-namespace Foxberry.Shop
+namespace Controller.Shop
 {
     public sealed class ShopItemPurchaseHandler
     {
@@ -14,9 +14,9 @@ namespace Foxberry.Shop
         private ShopManager _shopManager;
 
         public ShopItemPurchaseHandler(Hero hero = null,
-             ArmorManager armorManager = null,
-             ShopManager shopManager = null,
-             System.Func<IWalletManager> getWallet = null)
+        ArmorManager armorManager = null,
+        ShopManager shopManager = null,
+        System.Func<IWalletManager> getWallet = null)
         {
             _hero = hero;
             _abilityManager = _hero != null

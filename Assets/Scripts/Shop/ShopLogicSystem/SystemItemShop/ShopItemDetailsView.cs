@@ -4,7 +4,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Foxberry.Shop
+namespace Controller.Shop
 {
     internal sealed class ShopItemDetailsView
     {
@@ -23,18 +23,18 @@ namespace Foxberry.Shop
         private readonly Func<CoinType, Sprite> GetCurrencySprite;
 
         public ShopItemDetailsView(TextMeshProUGUI detailsNameText,
-             GameObject detailsTitleDivider,
-             TextMeshProUGUI detailsDescriptionText,
-             Image detailsItemIcon,
-             GameObject purchaseFrameObject,
-             GameObject priceTextObject,
-             GameObject priceIconObject,
-             GameObject buyButtonObject,
-             TextMeshProUGUI detailsPriceText,
-             Image detailsPriceCurrencyIcon,
-             Button buyButton,
-             Func<CoinType, Color> color,
-             Func<CoinType, Sprite> sprite)
+        GameObject detailsTitleDivider,
+        TextMeshProUGUI detailsDescriptionText,
+        Image detailsItemIcon,
+        GameObject purchaseFrameObject,
+        GameObject priceTextObject,
+        GameObject priceIconObject,
+        GameObject buyButtonObject,
+        TextMeshProUGUI detailsPriceText,
+        Image detailsPriceCurrencyIcon,
+        Button buyButton,
+        Func<CoinType, Color> color,
+        Func<CoinType, Sprite> sprite)
         {
             _detailsNameText = detailsNameText;
             _detailsTitleDivider = detailsTitleDivider;

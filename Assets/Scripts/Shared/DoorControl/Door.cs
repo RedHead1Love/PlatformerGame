@@ -1,5 +1,5 @@
 using AudioSystem;
-using Foxberry;
+using Controller;
 using Player;
 using Player.Input;
 using UnityEngine;
@@ -324,7 +324,9 @@ namespace DoorControl
                 _audioController.PlayOneShot(sound);
             }
             else
+            {
                 AudioSource.PlayClipAtPoint(sound, transform.position);
+            }
         }
 
         private bool ShouldPlaySound() => _checkPlayerDistance == false || IsPlayerInRange();

@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 using DoorControl;
-using Foxberry;
+using Controller;
 using GeneralLogicEnemies;
 using Player;
 using UnityEngine;
@@ -70,8 +70,8 @@ namespace GameLogic
             }
 
             save.WalletBalance = new CoinData(WalletManager.Instance.GetCoins(CoinType.Bronze),
-                 WalletManager.Instance.GetCoins(CoinType.Silver),
-                 WalletManager.Instance.GetCoins(CoinType.Gold));
+            WalletManager.Instance.GetCoins(CoinType.Silver),
+            WalletManager.Instance.GetCoins(CoinType.Gold));
         }
     }
 }

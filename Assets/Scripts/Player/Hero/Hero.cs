@@ -1,5 +1,5 @@
 using AudioSystem;
-using Foxberry;
+using Controller;
 using Player.Abilities;
 using Player.Input;
 using Player.StateMachine;
@@ -157,13 +157,13 @@ namespace Player
             }
 
             bool leftWallDetected = Physics2D.Raycast(_leftWallCheckPoint.position,
-                 Vector2.left,
-                 WallCheckDistance,
-                 _groundLayerMask);
+            Vector2.left,
+            WallCheckDistance,
+            _groundLayerMask);
             bool rightWallDetected = Physics2D.Raycast(_rightWallCheckPoint.position,
-                 Vector2.right,
-                 WallCheckDistance,
-                 _groundLayerMask);
+            Vector2.right,
+            WallCheckDistance,
+            _groundLayerMask);
             return leftWallDetected || rightWallDetected;
         }
 

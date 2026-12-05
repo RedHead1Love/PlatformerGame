@@ -3,7 +3,7 @@ using AudioSystem;
 using UnityEngine;
 using UnityEngine.Video;
 
-namespace Foxberry
+namespace Controller
 {
     public sealed class BossIntroSequence : IDisposable
     {
@@ -21,14 +21,14 @@ namespace Foxberry
         private bool _hasPlayedIntro;
 
         public BossIntroSequence(MonoBehaviour host,
-             VideoPlayer player,
-             GameObject panel,
-             string fileName,
-             BossHealthBar healthBar,
-             AudioController audio,
-             Action stopMovement,
-             Action startMusic,
-             Func<bool> isAlive)
+        VideoPlayer player,
+        GameObject panel,
+        string fileName,
+        BossHealthBar healthBar,
+        AudioController audio,
+        Action stopMovement,
+        Action startMusic,
+        Func<bool> isAlive)
         {
             _host = host;
             _introVideoPlayer = player;

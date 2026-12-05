@@ -1,4 +1,4 @@
-using Foxberry.Shop;
+using Controller.Shop;
 using Player.Input;
 using UnityEngine;
 using YG;
@@ -191,7 +191,9 @@ namespace NPC
                 CloseShop();
             }
             else
+            {
                 OpenShop();
+            }
         }
 
         private void SetAnimation(int state)
