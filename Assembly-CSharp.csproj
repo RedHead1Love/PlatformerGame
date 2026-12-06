@@ -9,7 +9,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{1319C18D-3C76-CE9E-2F78-CC97FBD94817}</ProjectGuid>
+    <ProjectGuid>{0115E60E-F0CD-BE1B-22BF-B53E041EF85E}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp</AssemblyName>
@@ -62,6 +62,7 @@
     <Compile Include="Assets\PluginYourGames\Scripts\Other\PlatformEventsYG2.cs" />
     <Compile Include="Assets\Scripts\Traps\LightningTrap.cs" />
     <Compile Include="Assets\Scripts\Enemy\HardBossLogic\BossStoneGolem.cs" />
+    <Compile Include="Assets\Scripts\Wallet\Interfaces\IWalletBalanceStore.cs" />
     <Compile Include="Assets\Scripts\Shop\ShopLogicSystem\SystemItemShop\ShopItemPurchaseHandler.cs" />
     <Compile Include="Assets\Scripts\Enemy\MiddleBossLogic\BossGolem.cs" />
     <Compile Include="Assets\PluginYourGames\Modules\AutoTranslateLangs\Scripts\UtilsLang.cs" />
@@ -300,7 +301,6 @@
     <Compile Include="Assets\PluginYourGames\Modules\InterstitialAdv\Scripts\InterstitialAdv_callingSimulation.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\ShowInInspectorAttribute.cs" />
     <Compile Include="Assets\Scripts\Player\StateMachine\BaseAttackState.cs" />
-    <Compile Include="Assets\Scripts\Wallet\IWalletBalanceStore.cs" />
     <Compile Include="Assets\PluginYourGames\Modules\AutoTranslateLangs\Scripts\LanguageYG.cs" />
     <Compile Include="Assets\Scripts\Game\Bosses\BossLocomotion.cs" />
     <Compile Include="Assets\Scripts\Shop\Abilities\PassiveHealthRegeneration.cs" />
@@ -311,7 +311,6 @@
     <Compile Include="Assets\Scripts\AudioSystem\AudioSystem\AudioSystem\AudioListenerState.cs" />
     <Compile Include="Assets\PluginYourGames\Modules\StickyAdv\Scripts\StickyAdv_yg.cs" />
     <Compile Include="Assets\Scripts\Game\GameLogicSystem\LoadGameSystem\LevelLoader.cs" />
-    <Compile Include="Assets\Scripts\Wallet\Interfaces\PersistentWallet.cs" />
     <Compile Include="Assets\Scripts\Game\GameLogicSystem\SaveSystem\JsonGameSaveStore.cs" />
     <Compile Include="Assets\Scripts\Player\Input\IInputProvider.cs" />
     <Compile Include="Assets\Scripts\Game\Bosses\BossHealthBar.cs" />
@@ -350,6 +349,7 @@
     <Compile Include="Assets\PluginYourGames\Scripts\Platform\ProjectSettings.cs" />
     <Compile Include="Assets\Scripts\Shop\Abilities\OnePunchManSystem.cs" />
     <Compile Include="Assets\Scripts\Game\GameLogicSystem\GameSystem\TutorialManager.cs" />
+    <Compile Include="Assets\Scripts\Wallet\PersistentWallet.cs" />
     <Compile Include="Assets\Scripts\Localization\LocalizedSprite.cs" />
     <Compile Include="Assets\Scripts\Enemy\EnemyLogicWithEnhancedStrike\HeavyAttackEnemy.cs" />
     <Compile Include="Assets\PluginYourGames\Modules\Authorization\Scripts\Auth_lang.cs" />

@@ -138,7 +138,6 @@ namespace GameLogic
             _snapshot ??= GameServices.Snapshot;
             if (_store == null || _snapshot == null)
             {
-                Debug.LogError("SaveSystem services are not configured. SaveSystem will be disabled.", this);
                 enabled = false;
                 return;
             }
